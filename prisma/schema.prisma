@@ -56,6 +56,9 @@ model Masjid {
   website           String?
   logoUrl           String?
   coverImageUrl     String?
+  googleMapLink     String?
+  Latitude          String?
+  Longitute         String? 
   createdAt         DateTime  @default(now())
   updatedAt         DateTime  @updatedAt
   isVerified        Boolean   @default(false)
